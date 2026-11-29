@@ -143,6 +143,44 @@
       text-align: center;
     }
   }
+
+	.keynote-bio-label {
+  font-weight: 700;
+  color: var(--navy, #3b4371);
+  margin: 1.1rem 0 0.4rem 0;
+  font-size: 1rem;
+}
+
+.keynote-bio p {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.98rem;
+}
+
+.keynote-bio-more summary {
+  display: inline-block;
+  color: var(--navy, #3b4371);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  margin-top: 0.15rem;
+}
+
+.keynote-bio-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.keynote-bio-more summary::after {
+  content: "Read full bio ▾";
+}
+
+.keynote-bio-more[open] summary::after {
+  content: "Show less ▴";
+}
+
+.keynote-bio-more[open] summary {
+  margin-bottom: 0.75rem;
+}
 </style>
 
 <div class="keynote-speakers-wrap">
@@ -245,12 +283,24 @@
     <h4 class="keynote-talk-title">Fundamental Research of (Trustworthy) Machine Learning for Atmospheric Science</h4>
     <p class="keynote-abstract-label">Abstract</p>
     <p class="keynote-abstract">Weather prediction stands as one of the most vital applications of big-data-driven artificial intelligence, profoundly affecting our daily lives. Despite the vast potential for advancements from the machine learning and computer vision communities, few researchers have had the unique opportunity to work closely with meteorologists. This talk will draw from the speaker's own collaborative experiences, illuminating both the successes and challenges faced, with the goal of inspiring and guiding future partnerships in weather and climate research. Additionally, the speaker will share insights into the intersections between meteorological applications and current developments in foundational models and generative artificial intelligence.</p>
-	  	      <p class="keynote-abstract-label">Short Bio</p>
-    <p class="keynote-abstract">Prof. Hsuan-Tien Lin received his B.S. in Computer Science and Information Engineering from National Taiwan University in 2001, and his M.S. and Ph.D. in Computer Science from California Institute of Technology in 2005 and 2008, respectively. He joined the Department of Computer Science and Information Engineering at National Taiwan University as an Assistant Professor in 2008, was promoted to Associate Professor in 2012, and has been a Professor since August 2017. In 2022, he was named the Cyberlink/Perfect Endowed Chair Professor; in 2025, he was named the Quanta Endowed Chair Professor. From 2016 to 2019, he served as Chief Data Scientist at Appier, a startup company that specializes in making AI easier to use across domains such as digital marketing and business intelligence, and he continued as its Chief Data Science Consultant until 2025.<br>
+	  	     <p class="keynote-bio-label">Short Bio</p>
+    <div class="keynote-bio">
+      <!-- Paragraph 1: Visible by default -->
+      <p>
+        Prof. Hsuan-Tien Lin received his B.S. in Computer Science and Information Engineering from National Taiwan University in 2001, and his M.S. and Ph.D. in Computer Science from California Institute of Technology in 2005 and 2008, respectively. He joined the Department of Computer Science and Information Engineering at National Taiwan University as an Assistant Professor in 2008, was promoted to Associate Professor in 2012, and has been a Professor since August 2017. In 2022, he was named the Cyberlink/Perfect Endowed Chair Professor; in 2025, he was named the Quanta Endowed Chair Professor. From 2016 to 2019, he served as Chief Data Scientist at Appier, a startup company that specializes in making AI easier to use across domains such as digital marketing and business intelligence, and he continued as its Chief Data Science Consultant until 2025.
+      </p>
 
-From the university, Prof. Lin received the Distinguished Teaching Awards in 2011, 2021, and 2026, earning him the recognition of Lifetime Distinguished Teaching. He received another lifetime recognition, the Outstanding Mentoring Award, in 2013. He also received five Outstanding Teaching Awards between 2016 and 2020. He co-authored the introductory machine learning textbook Learning from Data and offered two popular Mandarin-taught MOOCs, Machine Learning Foundations and Machine Learning Techniques, based on the textbook.<br>
+      <!-- Paragraphs 2 & 3: Hidden until clicked -->
+      <details class="keynote-bio-more">
+        <summary aria-label="Toggle full biography"></summary>
+        <p>
+From the university, Prof. Lin received the Distinguished Teaching Awards in 2011, 2021, and 2026, earning him the recognition of Lifetime Distinguished Teaching. He received another lifetime recognition, the Outstanding Mentoring Award, in 2013. He also received five Outstanding Teaching Awards between 2016 and 2020. He co-authored the introductory machine learning textbook Learning from Data and offered two popular Mandarin-taught MOOCs, Machine Learning Foundations and Machine Learning Techniques, based on the textbook.        </p>
+        <p>
+Prof. Lin served in the machine learning community as Program Co-Chair of NeurIPS 2020, Expo Co-Chair of ICML 2021, Workshop Co-Chair of NeurIPS 2022, Workshop Chair of NeurIPS 2023, Program Co-Chair of ACML 2024, General Co-Chair of ACML 2025, Senior Program Chair of NeurIPS 2025, and General Co-Chair of NeurIPS 2026. His research interests include mathematical foundations of machine learning, studies on new learning problems, and improvements to learning algorithms. He received the 2012 K.-T. Li Young Researcher Award from the ACM Taipei Chapter, the 2013 D.-Y. Wu Memorial Award from the National Science Council of Taiwan, the 2017 Creative Young Scholar Award from the Foundation for the Advancement of Outstanding Scholarship in Taiwan, the 2025 Breakthrough Chair Professorship from the Foundation for the Advancement of Outstanding Scholarship in Taiwan, and the 2025 Outstanding Research Award from the National Science and Technology Council of Taiwan. He co-led the teams that won third place in the slow track of KDDCup 2009, the championship of KDDCup 2010, the double championship in both tracks of KDDCup 2011, the championship of track 2 in KDDCup 2012, and the double championship in both tracks of KDDCup 2013.
 
-Prof. Lin served in the machine learning community as Program Co-Chair of NeurIPS 2020, Expo Co-Chair of ICML 2021, Workshop Co-Chair of NeurIPS 2022, Workshop Chair of NeurIPS 2023, Program Co-Chair of ACML 2024, General Co-Chair of ACML 2025, Senior Program Chair of NeurIPS 2025, and General Co-Chair of NeurIPS 2026. His research interests include mathematical foundations of machine learning, studies on new learning problems, and improvements to learning algorithms. He received the 2012 K.-T. Li Young Researcher Award from the ACM Taipei Chapter, the 2013 D.-Y. Wu Memorial Award from the National Science Council of Taiwan, the 2017 Creative Young Scholar Award from the Foundation for the Advancement of Outstanding Scholarship in Taiwan, the 2025 Breakthrough Chair Professorship from the Foundation for the Advancement of Outstanding Scholarship in Taiwan, and the 2025 Outstanding Research Award from the National Science and Technology Council of Taiwan. He co-led the teams that won third place in the slow track of KDDCup 2009, the championship of KDDCup 2010, the double championship in both tracks of KDDCup 2011, the championship of track 2 in KDDCup 2012, and the double championship in both tracks of KDDCup 2013.</p>
+        </p>
+      </details>
+    </div>
   </article>
 
   <!-- 7. Hugo Larochelle -->
