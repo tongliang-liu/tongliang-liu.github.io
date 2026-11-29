@@ -41,7 +41,238 @@
 
 <h2 id="participants">Keynote Speakers</h2>
 
+<style>
+  .keynote-speakers-wrap {
+    --navy: #3b4371;
+    --ink: #22252a;
+    --rule: #e5e7eb;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem 0 1.5rem 0;
+    color: var(--ink);
+    line-height: 1.65;
+  }
 
+  .keynote-card {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .keynote-card:last-child {
+    border-bottom: none;
+  }
+
+  .keynote-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .keynote-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .keynote-meta {
+    flex: 1;
+  }
+
+  .keynote-name {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 0.55rem 0;
+    line-height: 1.2;
+  }
+
+  .keynote-affiliation {
+    margin: 0 0 0.7rem 0;
+    font-size: 0.98rem;
+  }
+
+  .keynote-honors {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.8rem 0;
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+
+  .keynote-time {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  .keynote-talk-title {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 0.9rem 0;
+    line-height: 1.3;
+  }
+
+  .keynote-abstract-label {
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 0.4rem 0;
+    font-size: 1rem;
+  }
+
+  .keynote-abstract {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  @media (max-width: 640px) {
+    .keynote-top {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.15rem;
+    }
+
+    .keynote-talk-title,
+    .keynote-abstract-label {
+      text-align: center;
+    }
+  }
+</style>
+
+<div class="keynote-speakers-wrap">
+  <!-- 1. Bin Yu -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/bin-yu.jpg" alt="Bin Yu" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Bin Yu</h3>
+        <p class="keynote-affiliation">University of California, Berkeley</p>
+        <ul class="keynote-honors">
+          <li>Member, National Academy of Sciences</li>
+          <li>Member, American Academy of Arts and Sciences</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 14 December 2026 &middot; 9:00&ndash;10:00 am</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 2. Kun Zhang -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/kun-zhang.jpg" alt="Kun Zhang" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Kun Zhang</h3>
+        <p class="keynote-affiliation">Carnegie Mellon University &amp; Mohamed bin Zayed University of Artificial Intelligence</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 14 December 2026 &middot; 10:20&ndash;11:20 am</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 3. Yan Liu -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/yan-liu.jpg" alt="Yan Liu" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Yan Liu</h3>
+        <p class="keynote-affiliation">University of Southern California</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 14 December 2026 &middot; 1:00&ndash;2:00 pm</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 4. Jennifer Dy -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/jennifer-dy.jpg" alt="Jennifer Dy" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Jennifer Dy</h3>
+        <p class="keynote-affiliation">Northeastern University</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 14 December 2026 &middot; 3:20&ndash;4:20 pm</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 5. Masashi Sugiyama -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/masashi-sugiyama.jpg" alt="Masashi Sugiyama" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Masashi Sugiyama</h3>
+        <p class="keynote-affiliation">RIKEN Center for Advanced Intelligence Project (AIP) &amp; The University of Tokyo</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 15 December 2026 &middot; 9:00&ndash;10:00 am</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 6. Hsuan-Tien Lin -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/hsuan-tien-lin.jpg" alt="Hsuan-Tien Lin" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Hsuan-Tien Lin</h3>
+        <p class="keynote-affiliation">National Taiwan University</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 15 December 2026 &middot; 10:20&ndash;11:20 am</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+
+  <!-- 7. Hugo Larochelle -->
+  <article class="keynote-card">
+    <div class="keynote-top">
+      <img src="images/hugo-larochelle.jpg" alt="Hugo Larochelle" class="keynote-photo">
+      <div class="keynote-meta">
+        <h3 class="keynote-name">Hugo Larochelle</h3>
+        <p class="keynote-affiliation">Mila &ndash; Quebec AI Institute</p>
+        <ul class="keynote-honors">
+          <li>Honor / Distinction Line (Optional)</li>
+        </ul>
+        <p class="keynote-time"><strong>Talk time:</strong> 15 December 2026 &middot; 1:00&ndash;2:00 pm</p>
+      </div>
+    </div>
+    <h4 class="keynote-talk-title">TBA</h4>
+    <p class="keynote-abstract-label">Abstract</p>
+    <p class="keynote-abstract">Abstract TBA.</p>
+  </article>
+</div>
 
 
 <h2 id="program">Program</h2>
